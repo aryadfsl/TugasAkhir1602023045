@@ -1,100 +1,97 @@
-body {
-    font-family: Arial, sans-serif;
-    background-color: #f4f6f9;
+.footer-full {
+    width: 100vw;
+    margin-left: calc(50% - 50vw);
+    margin-right: calc(50% - 50vw);
+    border-radius: 0;
+    box-shadow: none;
 }
 
-.hero {
-    height: 500px;
-    background-image: url("../assets/background-motor2.png");
+.card.h-100 {
+    border-radius: 12px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+    border: 1px solid #e5e7eb;
+    transition: box-shadow 0.2s;
+}
+.card.h-100:hover {
+    box-shadow: 0 6px 24px rgba(0,0,0,0.13);
+}
+.card-img-top {
+    object-fit: cover;
+    width: 100%;
+    height: 180px;
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+}
+.card-body {
+    padding: 1.2rem 1.2rem 1rem 1.2rem;
+}
+.card-title {
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+.harga-text, .stok-text {
+    font-size: 1rem;
+    margin-bottom: 0.3rem;
+}
+.d-flex.justify-content-between {
+    gap: 0.7rem;
+    margin-top: 1rem;
+    justify-content: center !important;
+}
+.btn-detail, .btn-wishlist {
+    font-size: 1rem;
+    border-radius: 6px;
+    padding: 0.5rem 0;
+}
+.btn-detail {
+    min-width: 90px;
+}
+.btn-wishlist {
+    min-width: 90px;
+}
+.statistik-icon {
+    font-size: 2.5rem;
+    display: block;
+    margin: 0 auto;
+}
+.statistik-icon-motor {
+    color: #1976f6;
+}
+.statistik-icon-tersedia {
+    color: #2ecc40;
+}
+.statistik-icon-transaksi {
+    color: #ff3b3b;
+}
+.body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fa;
+    transition: 0.3s;
+}
+
+.dark-mode {
+    background-color: #121212;
+    color: white;
+}
+
+.dark-mode .card {
+    background-color: #1e1e1e;
+    color: white;
+}
+
+.hero-section {
+    height: 350px;
+    background-image: url("../assets/background..jpg");
     background-size: cover;
     background-position: center;
-    background-repeat: no-repeat;
-    position: relative;
-    padding-left: 20px;
-}
-
-.hero::before {
-    content: "";
-    position: absolute;
-    top: 0;
-    left: 0;
-    right: 0;
-    bottom: 0;
-    background: rgba(0, 0, 0, 0.4);
-}
-
-.hero .container {
-    position: relative;
-    z-index: 2;
-}
-
-.statistik-bg {
-    background: #f1f8fe;
-    padding: 40px 20px;
-    border-radius: 15px;
-}
-
-.statistik-card {
-    border: none;
-    border-radius: 15px;
-    transition: 0.3s;
-}
-
-.statistik-card:hover {
-    transform: translateY(-5px);
-}
-
-.statistik-title {
-    color: #333;
-    font-weight: 600;
-}
-
-.statistik-angka {
-    font-size: 2.5rem;
-    font-weight: bold;
-}
-
-.card {
-    border: none;
-    border-radius: 15px;
-    transition: 0.3s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
 }
 
 .card:hover {
-    transform: translateY(-6px);
-}
-
-.card img {
-    height: 220px;
-    object-fit: cover;
-    border-top-left-radius: 15px;
-    border-top-right-radius: 15px;
-}
-
-form .form-control,
-form .form-select {
-    border-radius: 10px;
-}
-
-button {
-    border-radius: 10px;
-}
-
-footer {
-    margin-top: 60px;
-}
-
-@media (max-width: 768px) {
-    .hero {
-        height: 350px;
-        text-align: center;
-    }
-
-    .hero h1 {
-        font-size: 1.8rem;
-    }
-
-    .statistik-angka {
-        font-size: 2rem;
-    }
+    transform: scale(1.03);
+    transition: 0.3s;
 }
